@@ -1,32 +1,23 @@
+\directlua{
+  pdf.setmajorversion(2)
+  pdf.setminorversion(0)
+  pdf.setcompresslevel(9)
+  pdf.setobjcompresslevel(3)
+}
 \documentclass[8pt,a4paper,landscape]{extarticle}
 
-\usepackage{iftex}
-\ifTUTeX
-  \usepackage{fontspec}
-  \IfFontExistsTF{Arial}{\setmainfont{Arial}\setsansfont{Arial}}{%
-    \IfFontExistsTF{Liberation Sans}{\setmainfont{Liberation Sans}\setsansfont{Liberation Sans}}{%
-      \IfFontExistsTF{DejaVu Sans}{\setmainfont{DejaVu Sans}\setsansfont{DejaVu Sans}}{%
-        \IfFontExistsTF{TeX Gyre Heros}{\setmainfont{TeX Gyre Heros}\setsansfont{TeX Gyre Heros}}{}}}}
-  \IfFontExistsTF{JetBrainsMono Nerd Font}{\setmonofont[Scale=0.82]{JetBrainsMono Nerd Font}}{%
-    \IfFontExistsTF{JetBrainsMono NF}{\setmonofont[Scale=0.82]{JetBrainsMono NF}}{%
-      \IfFontExistsTF{JetBrains Mono}{\setmonofont[Scale=0.82]{JetBrains Mono}}{%
-        \IfFontExistsTF{FiraCode Nerd Font}{\setmonofont[Scale=0.82]{FiraCode Nerd Font}}{%
-          \IfFontExistsTF{Fira Code}{\setmonofont[Scale=0.82]{Fira Code}}{%
-            \IfFontExistsTF{DejaVu Sans Mono}{\setmonofont[Scale=0.82]{DejaVu Sans Mono}}{%
-              \IfFontExistsTF{Liberation Mono}{\setmonofont[Scale=0.82]{Liberation Mono}}{}}}}}}}
-  \renewcommand{\familydefault}{\sfdefault}
-\else
-  \usepackage[utf8]{inputenc}
-  \usepackage[T1]{fontenc}
-  \usepackage{lmodern}
-  \IfFileExists{tgheros.sty}{\usepackage[scale=0.92]{tgheros}\renewcommand{\familydefault}{\sfdefault}}{%
-    \IfFileExists{helvet.sty}{\usepackage[scaled=0.92]{helvet}\renewcommand{\familydefault}{\sfdefault}}{}}
-  \IfFileExists{zi4.sty}{\usepackage[scaled=0.84]{zi4}}{%
-    \IfFileExists{FiraMono.sty}{\usepackage[scaled=0.80]{FiraMono}}{%
-      \usepackage[scaled=0.80]{beramono}}}
-\fi
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\IfFontExistsTF{Liberation Sans}{\setmainfont{Liberation Sans}\setsansfont{Liberation Sans}}{%
+  \IfFontExistsTF{TeX Gyre Heros}{\setmainfont{TeX Gyre Heros}\setsansfont{TeX Gyre Heros}}{%
+    \IfFontExistsTF{DejaVu Sans}{\setmainfont{DejaVu Sans}\setsansfont{DejaVu Sans}}{}}}
+\IfFontExistsTF{JetBrainsMono Nerd Font}{\setmonofont[Scale=0.82]{JetBrainsMono Nerd Font}}{%
+  \IfFontExistsTF{JetBrains Mono}{\setmonofont[Scale=0.82]{JetBrains Mono}}{%
+    \IfFontExistsTF{DejaVu Sans Mono}{\setmonofont[Scale=0.82]{DejaVu Sans Mono}}{%
+      \IfFontExistsTF{Liberation Mono}{\setmonofont[Scale=0.82]{Liberation Mono}}{}}}}
+\renewcommand{\familydefault}{\sfdefault}
 
-\usepackage[brazil,shorthands=off]{babel}
+\usepackage[brazilian,shorthands=off]{babel}
 \IfFileExists{upquote.sty}{\usepackage{upquote}}{}
 
 \usepackage[

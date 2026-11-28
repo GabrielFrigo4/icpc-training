@@ -32,7 +32,7 @@ Os capítulos são incluídos via `\InputIfFileExists`, então o caderno compila
 
 ## 🛠️ Compilação
 
-Requer uma distribuição TeX com `pdflatex` (TeX Live / MiKTeX). Se `latexmk` estiver disponível, ele é usado automaticamente; caso contrário, o `pdflatex` roda duas passadas para resolver o sumário.
+Requer uma distribuição TeX com `lualatex` (TeX Live / MiKTeX). Se `latexmk` estiver disponível, ele é usado automaticamente com `-lualatex`; caso contrário, o `lualatex` roda duas passadas para resolver o sumário.
 
 | Comando          | Finalidade                                                     |
 | :--------------- | :------------------------------------------------------------- |

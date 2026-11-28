@@ -8,7 +8,7 @@ MAKEFLAGS += --no-print-directory -s
 # ----------------------------------------------------------------
 
 LATEXMK    = latexmk
-PDFLATEX   = pdflatex
+LUALATEX   = lualatex
 
 TARGETS    = main.pdf
 
@@ -66,14 +66,14 @@ main.pdf: main.tex $(CHAPTERS)
 	mkdir -p build
 	printf "%s" "-> Compilando $@... "
 	if command -v $(LATEXMK) > "/dev/null" 2>&1; then \
-		if ! $(LATEXMK) -pdf -silent -interaction=nonstopmode -outdir=build $< > "/dev/null" 2>&1; then \
+		if ! $(LATEXMK) -lualatex -silent -interaction=nonstopmode -outdir=build $< > "/dev/null" 2>&1; then \
 			printf "%s\n" "[ERRO]"; \
 			printf "Falha ao compilar %s. Consulte o log em build/\n" "$<" >&2; \
 			exit 1; \
 		fi; \
 	else \
-		if ! $(PDFLATEX) -interaction=batchmode -output-directory=build $< > "/dev/null" 2>&1 || \
-		   ! $(PDFLATEX) -interaction=batchmode -output-directory=build $< > "/dev/null" 2>&1; then \
+		if ! $(LUALATEX) -interaction=batchmode -output-directory=build $< > "/dev/null" 2>&1 || \
+		   ! $(LUALATEX) -interaction=batchmode -output-directory=build $< > "/dev/null" 2>&1; then \
 			printf "%s\n" "[ERRO]"; \
 			printf "Falha ao compilar %s. Consulte o log em build/\n" "$<" >&2; \
 			exit 1; \
