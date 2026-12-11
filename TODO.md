@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 Status do Projeto
+## 📊 Matriz de Maturidade
 
 | Área                           |     Status      | Cobertura / Estado                                                                                                                 |
 | :----------------------------- | :-------------: | :--------------------------------------------------------------------------------------------------------------------------------- |
@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 Backlog & Próximas Frentes
+## 📌 Backlog & Próximas Evoluções
 
 - **Ciclo Nacional 2027:** Execução contínua dos simulados semanais (provas de 2019 a 2026) e upsolving rumo à Final Brasileira 2027.
 - **Caderno de Consultas (`consultas/main.pdf`):** Manter a meta de referência de **~25 páginas** como diretriz não-proibitiva (alvo típico da ICPC para se aproximar em densidade e concisão, sem constituir limite rígido).
