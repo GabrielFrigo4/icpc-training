@@ -1,10 +1,10 @@
 ---
-description: Diretrizes específicas de programação competitiva (ICPC, OBI, Codeforces) e restrições C++23 no repositório Marathon.
+description: Diretrizes específicas de programação competitiva (ICPC, OBI, Codeforces) e restrições C++23 no repositório ICPC.
 globs: "**/*"
 always_on: true
 ---
 
-# ICPC Marathon Hub AI Principles
+# ICPC Hub AI Principles
 
 ## 1. Foco e Propósito
 
